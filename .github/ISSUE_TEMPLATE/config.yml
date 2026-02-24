@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://yamchart.com/docs
+    about: Check the docs before filing — your answer might be there.
+  - name: Discussions
+    url: https://github.com/simon-spenc/yamchart-community/discussions
+    about: Ask questions, share dashboards, or discuss ideas.
